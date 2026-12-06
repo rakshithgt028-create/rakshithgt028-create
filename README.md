@@ -86,4 +86,4 @@ The trained model file must be supplied separately if it is excluded from Git.
  Installation and Setup
 Prerequisites
 
-- Python
+-Python
